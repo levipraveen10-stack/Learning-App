@@ -1,0 +1,122 @@
+/* Auth pages – Login & SignUp */
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-3);
+}
+
+.auth-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  width: 100%;
+  max-width: 420px;
+  box-shadow: var(--shadow-md);
+}
+
+.auth-card h1 {
+  margin-bottom: var(--space-1);
+}
+
+.auth-subtitle {
+  margin-bottom: var(--space-1);
+  font-size: var(--text-sm);
+}
+
+.auth-demo-hint {
+  margin-bottom: var(--space-3);
+  font-size: var(--text-xs);
+  font-style: italic;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.auth-label {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.auth-optional {
+  font-weight: 400;
+  color: var(--color-muted);
+}
+
+.auth-input {
+  padding: var(--space-2);
+  font-size: var(--text-base);
+  font-family: inherit;
+  color: var(--color-text);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  transition: border-color var(--transition-fast);
+}
+
+.auth-input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+.auth-input::placeholder {
+  color: var(--color-muted);
+}
+
+.auth-forgot {
+  font-size: var(--text-sm);
+  margin-top: calc(-1 * var(--space-1));
+}
+
+.auth-btn {
+  margin-top: var(--space-1);
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-base);
+  font-weight: 600;
+  font-family: inherit;
+  color: white;
+  background: var(--color-accent);
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: background var(--transition-fast);
+}
+
+.auth-btn:hover:not(:disabled) {
+  background: var(--color-accent-hover);
+}
+
+.auth-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.auth-error {
+  padding: var(--space-2);
+  margin-bottom: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--color-accent);
+  background: rgba(139, 0, 0, 0.08);
+  border: 1px solid rgba(139, 0, 0, 0.2);
+  border-radius: var(--radius-md);
+}
+
+.auth-switch {
+  margin-top: var(--space-3);
+  font-size: var(--text-sm);
+  text-align: center;
+}
+
+.auth-link {
+  font-weight: 600;
+}

@@ -1,0 +1,104 @@
+.video-library {
+  padding: var(--space-4);
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.video-library__inner h1 {
+  margin-bottom: var(--space-1);
+}
+
+.video-library__subtitle {
+  margin-bottom: var(--space-3);
+}
+
+.video-library__subjects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin-bottom: var(--space-4);
+}
+
+.video-library__subject {
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--text-sm);
+  font-family: inherit;
+  font-weight: 500;
+  color: var(--color-muted);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: color var(--transition-fast), border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.video-library__subject:hover {
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+.video-library__subject--active {
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+  background: rgba(139, 0, 0, 0.06);
+}
+
+.video-library__content h2 {
+  margin-bottom: var(--space-1);
+}
+
+.video-library__desc {
+  margin-bottom: var(--space-3);
+}
+
+.video-library__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: var(--space-3);
+}
+
+.video-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: box-shadow var(--transition-fast);
+}
+
+.video-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.video-card__embed {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+}
+
+.video-card__embed iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.video-card__body {
+  padding: var(--space-2);
+}
+
+.video-card__title {
+  margin-bottom: var(--space-1);
+  font-size: var(--text-base);
+}
+
+.video-card__channel {
+  font-size: var(--text-sm);
+  margin-bottom: var(--space-1);
+}
+
+.video-card__link {
+  font-size: var(--text-sm);
+  font-weight: 500;
+}

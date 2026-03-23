@@ -1,0 +1,44 @@
+.dashboard {
+  padding: var(--space-4);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.dashboard__inner h1 {
+  margin-bottom: var(--space-1);
+}
+
+.dashboard__subtitle {
+  margin-bottom: var(--space-4);
+}
+
+.dashboard__cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-3);
+}
+
+.dashboard__card {
+  display: block;
+  padding: var(--space-3);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-lg);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.dashboard__card:hover {
+  border-color: var(--color-accent);
+  box-shadow: var(--shadow-md);
+}
+
+.dashboard__card h3 {
+  margin-bottom: var(--space-2);
+  color: var(--color-accent);
+}
+
+.dashboard__card p {
+  margin-bottom: 0;
+}
